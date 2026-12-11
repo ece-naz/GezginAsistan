@@ -1,0 +1,10 @@
+{
+  "name": "GezginAsistan",
+  "description": "Kullanıcı tercihlerine göre akıllı, lojistik açıdan tutarlı seyahat rotaları oluşturan ve özelleştirilebilen yapay zeka seyahat asistanı.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
